@@ -1,0 +1,21 @@
+{
+  "title": "H5P × p5.js 互動遊戲地圖（我的內容）",
+  "language": "zh-TW",
+  "mainLibrary": "H5P.GameMap",
+  "embedTypes": [
+    "div"
+  ],
+  "license": "CC BY-SA",
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.GameMap",
+      "majorVersion": 1,
+      "minorVersion": 4
+    },
+    {
+      "machineName": "H5P.MultiChoice",
+      "majorVersion": 1,
+      "minorVersion": 16
+    }
+  ]
+}

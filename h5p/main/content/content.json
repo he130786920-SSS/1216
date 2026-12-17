@@ -1,0 +1,102 @@
+{
+  "title": "數位探索闖關地圖（我的內容）",
+  "subtitle": "點擊地圖上的關卡節點完成挑戰，解鎖下一關並累積分數！",
+  "theme": {
+    "bgTop": "#0f172a",
+    "bgBottom": "#1e3a5f",
+    "pathColor": "#38bdf8",
+    "accentColor": "#f59e0b"
+  },
+  "stages": [
+    {
+      "id": 1,
+      "name": "第 1 關：HTML 基礎營地",
+      "x": 0.14,
+      "y": 0.68,
+      "icon": "🏕️",
+      "question": "在 HTML 網頁結構中，哪一個標籤用來定義「最主要的大標題」？",
+      "options": [
+        "<h1>",
+        "<head>",
+        "<title>",
+        "<p>"
+      ],
+      "answer": 0,
+      "points": 20,
+      "hint": "標題標籤從 h1 到 h6，數字越小字體越大、層級越高。",
+      "explanation": "<h1> 代表第一層級主標題，通常用於頁面最重要的標題。"
+    },
+    {
+      "id": 2,
+      "name": "第 2 關：CSS 風格森林",
+      "x": 0.32,
+      "y": 0.36,
+      "icon": "🌲",
+      "question": "如果想讓網頁上的元素使用彈性排版（Flexbox），應該設定哪一個 CSS 屬性？",
+      "options": [
+        "position: flex;",
+        "display: flex;",
+        "layout: flex;",
+        "float: flex;"
+      ],
+      "answer": 1,
+      "points": 20,
+      "hint": "這個屬性用來決定元素的「顯示模式」。",
+      "explanation": "display: flex; 會將容器設為彈性盒模型，方便進行水平與垂直對齊。"
+    },
+    {
+      "id": 3,
+      "name": "第 3 關：p5.js 創意湖泊",
+      "x": 0.52,
+      "y": 0.65,
+      "icon": "🎨",
+      "question": "在 p5.js 程式架構中，哪一個函式會在畫布建立後「每秒不斷重複執行」來繪製動畫？",
+      "options": [
+        "setup()",
+        "preload()",
+        "draw()",
+        "createCanvas()"
+      ],
+      "answer": 2,
+      "points": 20,
+      "hint": "setup() 只執行一次，另一個核心函式負責持續更新畫面。",
+      "explanation": "draw() 預設每秒執行約 60 次，是 p5.js 製作互動與動畫的核心迴圈。"
+    },
+    {
+      "id": 4,
+      "name": "第 4 關：H5P 互動山谷",
+      "x": 0.72,
+      "y": 0.34,
+      "icon": "⛰️",
+      "question": "H5P 互動教材中，透過哪一種標準格式可以即時回傳學生的作答紀錄與分數？",
+      "options": [
+        "xAPI (Experience API)",
+        "PDF",
+        "MP4",
+        "PNG"
+      ],
+      "answer": 0,
+      "points": 20,
+      "hint": "這是數位學習領域常用來追蹤學習歷程的 API 標準。",
+      "explanation": "H5P 內建 xAPI 事件機制，可即時捕捉學生的作答內容、對錯與得分。"
+    },
+    {
+      "id": 5,
+      "name": "第 5 關：GitHub Pages 終點城堡",
+      "x": 0.88,
+      "y": 0.58,
+      "icon": "🏰",
+      "question": "將靜態網頁專案發佈到 GitHub Pages 時，根目錄通常需要哪一個預設首頁檔案？",
+      "options": [
+        "main.txt",
+        "home.doc",
+        "index.html",
+        "start.css"
+      ],
+      "answer": 2,
+      "points": 20,
+      "hint": "瀏覽器開啟網站網址時，預設會尋找的 HTML 檔名。",
+      "explanation": "網站伺服器與 GitHub Pages 預設皆以 index.html 作為進入點。"
+    }
+  ]
+}

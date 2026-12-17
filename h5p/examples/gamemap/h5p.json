@@ -1,0 +1,8 @@
+{
+  "title": "範例：遊戲地圖（生活英語闖關）",
+  "language": "zh-TW",
+  "mainLibrary": "H5P.GameMap",
+  "embedTypes": [
+    "div"
+  ]
+}

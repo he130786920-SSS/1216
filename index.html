@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H5P × p5.js 遊戲地圖</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- p5.js 官方 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>🗺️ H5P × p5.js 遊戲地圖</h1>
+        <p class="subtitle">互動式網頁教材專案｜支援即時 p5.js 地圖特效、作答紀錄與 CSV 匯出</p>
+      </div>
+      <div class="control-group">
+        <label for="contentSelect">內容</label>
+        <select id="contentSelect">
+          <option value="main">我的內容（h5p/main）</option>
+          <option value="gamemap">範例：遊戲地圖（Game Map）</option>
+        </select>
+        <button id="resetProgressBtn" class="btn btn-secondary" type="button">🔄 重新挑戰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 互動地圖主舞台（p5.js 畫布 + H5P 題目互動視窗） -->
+    <section class="card stage-card">
+      <div class="stage-header">
+        <div>
+          <h2 id="mapTitle">載入中...</h2>
+          <p id="mapSubtitle" class="muted">請點擊下方地圖上的關卡節點開始作答</p>
+        </div>
+        <div class="progress-badge" id="progressBadge">進度：0 / 0 關</div>
+      </div>
+
+      <!-- p5.js 畫布容器 -->
+      <div id="p5-container" class="p5-stage" aria-label="p5.js 互動遊戲地圖"></div>
+
+      <!-- 關卡快速按鈕列（方便鍵盤與行動裝置操作） -->
+      <div id="stageQuickBar" class="stage-quick-bar"></div>
+    </section>
+
+    <!-- H5P 互動題目彈窗 -->
+    <div id="quizModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalStageTitle">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modalStageTitle">第 1 關</h3>
+          <button id="closeModalBtn" class="icon-btn" type="button" aria-label="關閉">✕</button>
+        </div>
+        <div class="modal-body">
+          <p id="modalQuestion" class="question-text"></p>
+          <div id="modalOptions" class="options-list"></div>
+          <div class="hint-row">
+            <button id="showHintBtn" class="btn btn-ghost" type="button">💡 顯示提示</button>
+            <span id="hintText" class="hint-text hidden"></span>
+          </div>
+          <div id="feedbackBox" class="feedback-box hidden"></div>
+        </div>
+        <div class="modal-footer">
+          <button id="submitAnswerBtn" class="btn btn-primary" type="button">送出答案</button>
+          <button id="nextStageBtn" class="btn btn-success hidden" type="button">返回地圖 ➡️</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 作答紀錄區 -->
+    <section class="card">
+      <div class="section-header">
+        <h2>📒 作答紀錄</h2>
+        <div class="section-actions">
+          <button id="clearLogBtn" class="btn btn-ghost" type="button">清空紀錄</button>
+          <button id="exportCsvBtn" class="btn btn-primary" type="button">📥 匯出 CSV</button>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table id="recordTable">
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>關</th>
+              <th>題目</th>
+              <th>作答</th>
+              <th>對錯</th>
+              <th>得分</th>
+            </tr>
+          </thead>
+          <tbody id="recordTableBody">
+            <tr class="empty-row">
+              <td colspan="6">尚無作答紀錄，請點擊地圖上的關卡開始挑戰！</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="summary-row">
+              <td colspan="6" id="totalScoreCell">總分：尚未作答</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- H5P 載入檢查區 -->
+    <section class="card">
+      <div class="section-header">
+        <h2>H5P 載入檢查</h2>
+        <button id="copyReportBtn" class="btn btn-secondary" type="button">📋 複製報告給 AI</button>
+      </div>
+      <pre id="diagnosticOutput" class="diagnostic-box">正在檢查 H5P 與 p5.js 環境...</pre>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>H5P × p5.js 互動網頁教材專案（20261216）｜支援 VS Code Live Server 與 GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

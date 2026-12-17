@@ -1,0 +1,84 @@
+{
+  "title": "生活英語闖關地圖（Game Map 範例）",
+  "subtitle": "跟著地圖環遊生活場景，完成英語小測驗！",
+  "theme": {
+    "bgTop": "#134e4a",
+    "bgBottom": "#0f766e",
+    "pathColor": "#5eead4",
+    "accentColor": "#fbbf24"
+  },
+  "stages": [
+    {
+      "id": 1,
+      "name": "第 1 關：咖啡廳點餐",
+      "x": 0.16,
+      "y": 0.62,
+      "icon": "☕",
+      "question": "在咖啡廳想點一杯「外帶美式咖啡」，下列哪一句最自然？",
+      "options": [
+        "I'd like an Americano to go, please.",
+        "I want coffee walk outside.",
+        "Give me Americano run away.",
+        "Coffee is going to home."
+      ],
+      "answer": 0,
+      "points": 25,
+      "hint": "外帶常用片語是「to go」或「takeaway」。",
+      "explanation": "I'd like ... to go, please. 是最禮貌且道地的點餐外帶用法。"
+    },
+    {
+      "id": 2,
+      "name": "第 2 關：捷運問路",
+      "x": 0.4,
+      "y": 0.35,
+      "icon": "🚇",
+      "question": "想禮貌詢問「請問最近的捷運站在哪裡？」，應該怎麼說？",
+      "options": [
+        "Where is MRT go?",
+        "Excuse me, could you tell me where the nearest MRT station is?",
+        "Tell me MRT station now.",
+        "How much is the nearest MRT station?"
+      ],
+      "answer": 1,
+      "points": 25,
+      "hint": "使用 Excuse me 與 could you tell me 開頭最禮貌。",
+      "explanation": "間接問句語序為 where + 主詞 + 動詞，因此是 where the nearest MRT station is。"
+    },
+    {
+      "id": 3,
+      "name": "第 3 關：書店結帳",
+      "x": 0.65,
+      "y": 0.66,
+      "icon": "📚",
+      "question": "店員問你「Do you need a receipt?」，這句話的意思是什麼？",
+      "options": [
+        "你需要塑膠袋嗎？",
+        "你需要收據（發票）嗎？",
+        "你要刷卡嗎？",
+        "你有會員卡嗎？"
+      ],
+      "answer": 1,
+      "points": 25,
+      "hint": "receipt 發音為 /rɪˈsiːt/，p 不發音。",
+      "explanation": "receipt 的意思是「收據、發票」。"
+    },
+    {
+      "id": 4,
+      "name": "第 4 關：機場登機",
+      "x": 0.85,
+      "y": 0.38,
+      "icon": "✈️",
+      "question": "在機場看到告示牌寫著「Boarding Gate 12」，代表什麼意思？",
+      "options": [
+        "12 號行李轉盤",
+        "12 號免稅商店",
+        "12 號登機門",
+        "12 號海關出口"
+      ],
+      "answer": 2,
+      "points": 25,
+      "hint": "boarding 是登機，gate 是門。",
+      "explanation": "Boarding Gate 即為「登機門」。"
+    }
+  ]
+}
